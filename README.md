@@ -58,8 +58,10 @@ Yishi Song Series
 AI 可以協助資料整理、研究、檢查、批判與修整，但作品的方向、內容取捨及最後決定，始終由創作者負責。
 
 六、作品入口
+
 Portaly 官方作品入口：
 https://portaly.cc/YiS1151111
+
 GitHub 創作與公開資料：
 https://github.com/ChangYi412303
 
