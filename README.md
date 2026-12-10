@@ -1,6 +1,6 @@
 枍奭 YISHI UNIVERSE
 
-Yishi-Universe - A Different Way to Fix Ur Life & Make it Better.
+Yishi Universe - A Different Way to Fix Ur Life & Make it Better.
 
 一、枍奭是什麼？
 
